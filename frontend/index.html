@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Face Attendance</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>FaceAI</h2>
+        <nav>
+            <a class="active"><i class="ri-camera-line"></i> Attendance</a>
+            <a><i class="ri-file-list-3-line"></i> Records</a>
+            <a><i class="ri-settings-3-line"></i> Settings</a>
+        </nav>
+        <span class="version">v1.0</span>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <h1>Face Attendance</h1>
+                <p>AI-powered biometric tracking</p>
+            </div>
+            <div class="time" id="clock"></div>
+        </header>
+
+        <!-- Content -->
+        <section class="content">
+
+            <!-- Camera -->
+            <div class="camera-card">
+                <video id="video" autoplay muted></video>
+                <canvas id="overlay"></canvas>
+            </div>
+
+            <!-- Panel -->
+            <div class="panel">
+
+                <div class="action-card">
+                    <button id="entryBtn" class="action entry active">
+                        <i class="ri-login-box-line"></i> ENTRY
+                    </button>
+                    <button id="exitBtn" class="action exit">
+                        <i class="ri-logout-box-line"></i> EXIT
+                    </button>
+                </div>
+
+                <div class="status-card">
+                    <h3>Status</h3>
+                    <p id="status">Waiting for face recognition…</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Guidelines</h4>
+                    <ul>
+                        <li>Good lighting</li>
+                        <li>Single face</li>
+                        <li>Face camera clearly</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
